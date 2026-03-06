@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "LinkVault",
+  "name": "VocaFolders",
   "version": "1.0.0",
   "description": "Save and organize links into folders",
   "action": {
